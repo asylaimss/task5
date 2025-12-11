@@ -1,0 +1,19 @@
+{
+  "name": "Certificate #5",
+  "description": "Graduate: Olivia Green, Program: Blockchain, Grade: C",
+  "image": "https://placehold.co/600x400?text=Certificate+5",
+  "attributes": [
+    {
+      "trait_type": "Graduate",
+      "value": "Olivia Green"
+    },
+    {
+      "trait_type": "Program",
+      "value": "Blockchain"
+    },
+    {
+      "trait_type": "Grade",
+      "value": "C"
+    }
+  ]
+}

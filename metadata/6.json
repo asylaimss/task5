@@ -1,0 +1,19 @@
+{
+  "name": "Certificate #6",
+  "description": "Graduate: Mason Hill, Program: Game Development, Grade: A",
+  "image": "https://placehold.co/600x400?text=Certificate+6",
+  "attributes": [
+    {
+      "trait_type": "Graduate",
+      "value": "Mason Hill"
+    },
+    {
+      "trait_type": "Program",
+      "value": "Game Development"
+    },
+    {
+      "trait_type": "Grade",
+      "value": "A"
+    }
+  ]
+}

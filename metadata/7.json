@@ -1,0 +1,19 @@
+{
+  "name": "Certificate #7",
+  "description": "Graduate: Ava Scott, Program: Web Development, Grade: A",
+  "image": "https://placehold.co/600x400?text=Certificate+7",
+  "attributes": [
+    {
+      "trait_type": "Graduate",
+      "value": "Ava Scott"
+    },
+    {
+      "trait_type": "Program",
+      "value": "Web Development"
+    },
+    {
+      "trait_type": "Grade",
+      "value": "A"
+    }
+  ]
+}

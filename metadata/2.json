@@ -1,0 +1,19 @@
+{
+  "name": "Certificate #2",
+  "description": "Graduate: Liam Taylor, Program: AI Engineering, Grade: A",
+  "image": "https://placehold.co/600x400?text=Certificate+2",
+  "attributes": [
+    {
+      "trait_type": "Graduate",
+      "value": "Liam Taylor"
+    },
+    {
+      "trait_type": "Program",
+      "value": "AI Engineering"
+    },
+    {
+      "trait_type": "Grade",
+      "value": "A"
+    }
+  ]
+}

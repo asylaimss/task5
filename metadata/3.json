@@ -1,0 +1,19 @@
+{
+  "name": "Certificate #3",
+  "description": "Graduate: Sophia Clark, Program: Software Development, Grade: A",
+  "image": "https://placehold.co/600x400?text=Certificate+3",
+  "attributes": [
+    {
+      "trait_type": "Graduate",
+      "value": "Sophia Clark"
+    },
+    {
+      "trait_type": "Program",
+      "value": "Software Development"
+    },
+    {
+      "trait_type": "Grade",
+      "value": "A"
+    }
+  ]
+}

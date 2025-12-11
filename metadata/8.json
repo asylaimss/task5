@@ -1,0 +1,19 @@
+{
+  "name": "Certificate #8",
+  "description": "Graduate: James Carter, Program: Cloud Engineering, Grade: B",
+  "image": "https://placehold.co/600x400?text=Certificate+8",
+  "attributes": [
+    {
+      "trait_type": "Graduate",
+      "value": "James Carter"
+    },
+    {
+      "trait_type": "Program",
+      "value": "Cloud Engineering"
+    },
+    {
+      "trait_type": "Grade",
+      "value": "B"
+    }
+  ]
+}

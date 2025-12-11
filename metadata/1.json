@@ -1,0 +1,19 @@
+{
+  "name": "Certificate #1",
+  "description": "Graduate: Emma White, Program: Cybersecurity, Grade: B",
+  "image": "https://placehold.co/600x400?text=Certificate+1",
+  "attributes": [
+    {
+      "trait_type": "Graduate",
+      "value": "Emma White"
+    },
+    {
+      "trait_type": "Program",
+      "value": "Cybersecurity"
+    },
+    {
+      "trait_type": "Grade",
+      "value": "B"
+    }
+  ]
+}

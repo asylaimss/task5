@@ -1,0 +1,19 @@
+{
+  "name": "Certificate #4",
+  "description": "Graduate: Noah Brown, Program: Data Science, Grade: B",
+  "image": "https://placehold.co/600x400?text=Certificate+4",
+  "attributes": [
+    {
+      "trait_type": "Graduate",
+      "value": "Noah Brown"
+    },
+    {
+      "trait_type": "Program",
+      "value": "Data Science"
+    },
+    {
+      "trait_type": "Grade",
+      "value": "B"
+    }
+  ]
+}

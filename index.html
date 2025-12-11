@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NFT Certificates Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>NFT Certificates Gallery</h1>
+
+  <div class="filters">
+    <input type="text" id="searchInput" placeholder="Search by graduate name...">
+    <select id="programFilter">
+      <option value="">All programs</option>
+      <option value="Blockchain">Blockchain</option>
+      <option value="Cybersecurity">Cybersecurity</option>
+      <option value="AI Engineering">AI Engineering</option>
+      <option value="Software Development">Software Development</option>
+      <option value="Data Science">Data Science</option>
+      <option value="Game Development">Game Development</option>
+      <option value="Web Development">Web Development</option>
+      <option value="Cloud Engineering">Cloud Engineering</option>
+      <option value="FinTech">FinTech</option>
+    </select>
+    <select id="gradeFilter">
+      <option value="">All grades</option>
+      <option value="A">Grade A</option>
+      <option value="B">Grade B</option>
+      <option value="C">Grade C</option>
+    </select>
+  </div>
+
+  <div id="gallery" class="gallery"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

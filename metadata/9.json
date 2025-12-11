@@ -1,0 +1,19 @@
+{
+  "name": "Certificate #9",
+  "description": "Graduate: Mia Lewis, Program: FinTech, Grade: A",
+  "image": "https://placehold.co/600x400?text=Certificate+9",
+  "attributes": [
+    {
+      "trait_type": "Graduate",
+      "value": "Mia Lewis"
+    },
+    {
+      "trait_type": "Program",
+      "value": "FinTech"
+    },
+    {
+      "trait_type": "Grade",
+      "value": "A"
+    }
+  ]
+}
